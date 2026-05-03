@@ -1,0 +1,1 @@
+A Machine Learning-based web application that detects whether a product review is Fake or Real and performs sentiment analysis (Positive, Negative, Neutral). It supports single review input as well as batch prediction using CSV/Excel files, and allows users to download prediction results in CSV format.
