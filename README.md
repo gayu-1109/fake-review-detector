@@ -1,1 +1,21 @@
-A Machine Learning-based web application that detects whether a product review is Fake or Real and performs sentiment analysis (Positive, Negative, Neutral). It supports single review input as well as batch prediction using CSV/Excel files, and allows users to download prediction results in CSV format.
+A Machine Learning-based web application that detects whether a review is **FAKE or REAL** and also shows sentiment (Positive, Negative, Neutral).
+
+---
+
+## 🚀 Features
+- Single review prediction
+- Batch file (CSV/Excel) prediction
+- Confidence score
+- Sentiment analysis
+- Download results as CSV
+
+## 📸 Project Preview
+
+### 🏠 User Interface
+![UI](images/ui.png)
+
+### 🔍 Single Review Prediction
+![Single](images/single-prediction.png)
+
+### 📂 Batch File Prediction
+![Batch](images/batch-prediction.png)
